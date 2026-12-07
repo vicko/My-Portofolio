@@ -3,76 +3,152 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portofolio pribadi Vicko">
-  <title>Vicko — Portofolio</title>
+  <meta name="description" content="Portofolio pribadi Vicko Arifaldo—siswa MPLB yang tertarik pada teknologi, pemrograman, dan desain digital.">
+  <title>Vicko Arifaldo — Portofolio</title>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <header class="navbar">
-    <a class="logo" href="#">Vicko</a>
+    <a class="logo" href="#beranda" aria-label="Kembali ke bagian beranda">Vicko<span>.</span></a>
 
     <nav aria-label="Navigasi utama">
       <a href="#tentang">Tentang</a>
+      <a href="#keahlian">Keahlian</a>
       <a href="#proyek">Proyek</a>
       <a href="#kontak">Kontak</a>
     </nav>
   </header>
 
   <main>
-    <section class="hero">
-      <div>
-        <p class="label">Halo, aku</p>
+    <section id="beranda" class="hero">
+      <div class="hero-content">
+        <p class="label">Halo, saya</p>
         <h1>Vicko Arifaldo.</h1>
-        <p>
-          Saya membangun website dan mengembangkan ide menjadi
-          pengalaman digital yang sederhana dan berguna.
+        <p class="hero-description">
+          Saya membangun website dan mengubah ide menjadi pengalaman digital
+          yang sederhana, menarik, dan berguna.
         </p>
-        <a class="button" href="#proyek">Lihat proyek</a>
+
+        <div class="hero-actions">
+          <a class="button" href="#proyek">Lihat proyek</a>
+          <a class="button button-secondary" href="#kontak">Hubungi saya</a>
+        </div>
       </div>
     </section>
 
     <section id="tentang" class="section">
-      <h2>Tentang Saya</h2>
-      <p>
-        Saya Murid SMKN 1 MALANG Jurusan MPLB, saya sekarang 
-        Tertarik Mempelajari Philosopy Dan Programmer 
-      </p>
+      <div class="section-heading">
+        <p class="section-label">Tentang Saya</p>
+        <h2>Mengenal saya lebih dekat</h2>
+      </div>
 
-      <div class="skills">
-        <span>HTML</span>
-        <span>CSS</span>
-        <span>JavaScript</span>
+      <div class="about-content">
+        <p>
+          Saya merupakan siswa SMK Negeri 1 Malang jurusan Manajemen
+          Perkantoran dan Layanan Bisnis (MPLB). Saat ini, saya sedang
+          mempelajari pemrograman web dan tertarik pada filsafat serta
+          teknologi.
+        </p>
+        <p>
+          Saya percaya bahwa teknologi dapat dibuat sederhana dan mudah
+          digunakan melalui pembelajaran yang konsisten, rasa ingin tahu,
+          serta perhatian terhadap detail.
+        </p>
+      </div>
+    </section>
+
+    <section id="keahlian" class="section">
+      <div class="section-heading">
+        <p class="section-label">Keahlian</p>
+        <h2>Teknologi yang sedang dipelajari</h2>
+      </div>
+
+      <div class="skills" aria-label="Daftar keahlian">
+        <article class="skill-card">
+          <span class="skill-number">01</span>
+          <h3>HTML</h3>
+          <p>Membangun struktur konten web yang rapi dan mudah diakses.</p>
+        </article>
+
+        <article class="skill-card">
+          <span class="skill-number">02</span>
+          <h3>CSS</h3>
+          <p>Mendesain tampilan antarmuka yang responsif dan menarik.</p>
+        </article>
+
+        <article class="skill-card">
+          <span class="skill-number">03</span>
+          <h3>JavaScript</h3>
+          <p>Menambahkan interaksi dan membuat halaman web lebih dinamis.</p>
+        </article>
       </div>
     </section>
 
     <section id="proyek" class="section">
-      <h2>Proyek Pilihan</h2>
+      <div class="section-heading">
+        <p class="section-label">Portofolio</p>
+        <h2>Proyek Pilihan</h2>
+      </div>
 
       <div class="projects">
         <article class="card">
-          <h3>Nama Proyek</h3>
-          <p>untuk sekarang saya masih mempelajari cara pemakaian github, vs code dan basic programmer.</p>
-          <a href="#">Lihat proyek →</a>
+          <div class="card-header">
+            <span>Proyek 01</span>
+            <span>Dalam pembelajaran</span>
+          </div>
+          <h3>Portofolio Pribadi</h3>
+          <p>
+            Website portofolio yang dibangun dengan HTML, CSS, dan JavaScript
+            sebagai media untuk mempelajari pengembangan website serta
+            menampilkan perjalanan dan karya saya.
+          </p>
+          <a href="#" aria-label="Lihat detail proyek Portofolio Pribadi">
+            Lihat proyek <span aria-hidden="true">→</span>
+          </a>
         </article>
 
         <article class="card">
+          <div class="card-header">
+            <span>Proyek 02</span>
+            <span>Rencana</span>
+          </div>
           <h3>Proyek Berikutnya</h3>
-          <p>Tambahkan proyek yang pernah atau sedang kamu kerjakan.</p>
-          <a href="#">Lihat proyek →</a>
+          <p>
+            Ruang untuk menampilkan proyek yang pernah atau sedang
+            dikerjakan, lengkap dengan teknologi, tantangan, dan hasil
+            yang dicapai.
+          </p>
+          <a href="#" aria-label="Lihat detail proyek berikutnya">
+            Lihat proyek <span aria-hidden="true">→</span>
+          </a>
         </article>
       </div>
     </section>
 
-    <section id="kontak" class="section">
-      <h2>Hubungi Saya</h2>
-      <p>Ingin bekerja sama atau sekadar menyapa?</p>
-      <a class="button" href="mailto:aldousss444@gmail.com">Kirim email</a>
+    <section id="kontak" class="section contact">
+      <div class="section-heading">
+        <p class="section-label">Kontak</p>
+        <h2>Memulai percakapan</h2>
+      </div>
+
+      <p>
+        Tertarik untuk bekerja sama atau sekadar menyapa?
+        Saya akan senang mendengar kabar dari Anda.
+      </p>
+
+      <a class="button" href="mailto:aldousss444@gmail.com">
+        Kirim email
+      </a>
     </section>
   </main>
 
   <footer>
-    <p>© <span id="year"></span> Vicko</p>
+    <p>© <span id="year"></span> Vicko Arifaldo.</p>
   </footer>
 
   <script src="script.js"></script>
