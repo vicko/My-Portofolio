@@ -11,7 +11,7 @@ if (menuToggle && navigation) {
       isOpen ? "Buka menu navigasi" : "Tutup menu navigasi"
     );
 
-    navigation.classList.toggle("is-open", !isOpen);
+    navigation.classList.toggle("nav-open", !isOpen);
     document.body.classList.toggle("menu-open", !isOpen);
   });
 
@@ -19,7 +19,7 @@ if (menuToggle && navigation) {
     if (event.target.closest("a")) {
       menuToggle.setAttribute("aria-expanded", "false");
       menuToggle.setAttribute("aria-label", "Buka menu navigasi");
-      navigation.classList.remove("is-open");
+      navigation.classList.remove("nav-open");
       document.body.classList.remove("menu-open");
     }
   });

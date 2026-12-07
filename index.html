@@ -28,6 +28,7 @@
     rel="stylesheet"
   >
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="enhancements.css">
   <script src="script.js" defer></script>
 </head>
 
@@ -53,6 +54,7 @@
 
     <nav id="navigasi-utama" class="nav-links" aria-label="Navigasi utama">
       <a href="#tentang">Tentang</a>
+      <a href="#cara-belajar">Cara belajar</a>
       <a href="#keahlian">Keahlian</a>
       <a href="#proyek">Proyek</a>
       <a href="#kontak">Kontak</a>
@@ -60,9 +62,9 @@
   </header>
 
   <main id="main-content">
-    <section id="beranda" class="hero" aria-labelledby="judul-utama">
+    <section id="beranda" class="hero hero-expanded" aria-labelledby="judul-utama">
       <div class="hero-content">
-        <p class="label">Halo, saya</p>
+        <p class="label"><span class="status-dot" aria-hidden="true"></span> Siswa MPLB · Web learner</p>
         <h1 id="judul-utama">Vicko Arifaldo.</h1>
 
         <p class="hero-description">
@@ -75,6 +77,20 @@
           <a class="button button-secondary" href="#kontak">Hubungi saya</a>
         </div>
       </div>
+
+      <aside class="intro-card" aria-label="Ringkasan profil">
+        <div class="intro-card-top">
+          <span class="intro-symbol" aria-hidden="true">V.</span>
+          <span class="intro-badge">Sedang bertumbuh</span>
+        </div>
+        <p class="intro-kicker">FOKUS SAYA</p>
+        <h2>Membangun fondasi web, satu langkah setiap hari.</h2>
+        <div class="focus-list">
+          <span><b>01</b> Struktur dengan HTML</span>
+          <span><b>02</b> Tampilan dengan CSS</span>
+          <span><b>03</b> Interaksi dengan JavaScript</span>
+        </div>
+      </aside>
     </section>
 
     <section id="tentang" class="section" aria-labelledby="judul-tentang">
@@ -95,6 +111,32 @@
           Saya percaya teknologi menjadi lebih mudah digunakan melalui
           pembelajaran konsisten, rasa ingin tahu, dan perhatian pada detail.
         </p>
+      </div>
+    </section>
+
+    <section id="cara-belajar" class="section approach-section" aria-labelledby="judul-cara-belajar">
+      <div class="section-heading">
+        <p class="section-label">Prinsip Saya</p>
+        <h2 id="judul-cara-belajar">Cara saya mendekati hal baru</h2>
+        <p class="section-intro">Bukan cuma soal menulis kode—saya juga ingin memahami alasan di balik setiap proses.</p>
+      </div>
+
+      <div class="approach-grid">
+        <article class="approach-card">
+          <span class="approach-icon" aria-hidden="true">↗</span>
+          <h3>Mulai dari dasar</h3>
+          <p>Memahami fondasi terlebih dahulu agar bisa membangun sesuatu dengan lebih percaya diri.</p>
+        </article>
+        <article class="approach-card">
+          <span class="approach-icon" aria-hidden="true">◎</span>
+          <h3>Perhatikan detail</h3>
+          <p>Mencari cara agar tampilan tetap rapi, nyaman digunakan, dan mudah dipahami.</p>
+        </article>
+        <article class="approach-card">
+          <span class="approach-icon" aria-hidden="true">✳</span>
+          <h3>Terus eksplorasi</h3>
+          <p>Mengikuti rasa ingin tahu—dari teknologi, desain digital, sampai filsafat.</p>
+        </article>
       </div>
     </section>
 
@@ -129,13 +171,21 @@
       <div class="section-heading">
         <p class="section-label">Portofolio</p>
         <h2 id="judul-proyek">Proyek Pilihan</h2>
+        <p class="section-intro">Kumpulan karya dan ruang untuk eksperimen berikutnya.</p>
       </div>
 
       <div class="projects">
-        <article class="card">
+        <article class="card project-card">
           <div class="card-header">
-            <span>Proyek 01</span>
-            <span>Dalam pembelajaran</span>
+            <span>PROYEK 01</span>
+            <span class="project-status"><i></i> Dalam pembelajaran</span>
+          </div>
+
+          <div class="project-art project-art-portfolio" aria-hidden="true">
+            <span class="art-window"><i></i><i></i><i></i></span>
+            <span class="art-title">Halo, dunia<span>.</span></span>
+            <span class="art-line"></span>
+            <span class="art-line short"></span>
           </div>
 
           <h3>Portofolio Pribadi</h3>
@@ -144,6 +194,9 @@
             mempelajari pengembangan web sambil menampilkan perjalanan dan
             karya saya.
           </p>
+          <div class="tech-tags" aria-label="Teknologi yang digunakan">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
 
           <a
             href="https://github.com/vicko/My-Portofolio"
@@ -155,17 +208,27 @@
           </a>
         </article>
 
-        <article class="card">
+        <article class="card project-card">
           <div class="card-header">
-            <span>Proyek 02</span>
-            <span>Rencana</span>
+            <span>PROYEK 02</span>
+            <span class="project-status planned"><i></i> Berikutnya</span>
           </div>
 
-          <h3>Proyek Berikutnya</h3>
+          <div class="project-art project-art-next" aria-hidden="true">
+            <span class="next-orbit orbit-one"></span>
+            <span class="next-orbit orbit-two"></span>
+            <span class="next-star">✳</span>
+            <span class="next-caption">IDE → EKSPERIMEN</span>
+          </div>
+
+          <h3>Eksperimen Berikutnya</h3>
           <p>
-            Ruang untuk menampilkan proyek yang telah, sedang, atau akan
-            dikerjakan beserta teknologi, tantangan, dan hasilnya.
+            Saya sedang mencari ide untuk proyek web kecil berikutnya.
+            Bagian ini akan diisi dengan proses, tantangan, dan hasil saat sudah mulai dikerjakan.
           </p>
+          <div class="tech-tags" aria-label="Fokus yang ingin dieksplorasi">
+            <span>Ide baru</span><span>Belajar</span>
+          </div>
 
           <a
             href="https://github.com/vicko"
@@ -180,24 +243,27 @@
     </section>
 
     <section id="kontak" class="section contact" aria-labelledby="judul-kontak">
-      <div class="section-heading">
-        <p class="section-label">Kontak</p>
-        <h2 id="judul-kontak">Memulai percakapan</h2>
+      <div class="contact-panel">
+        <div class="section-heading">
+          <p class="section-label">Kontak</p>
+          <h2 id="judul-kontak">Memulai percakapan</h2>
+        </div>
+
+        <p>
+          Tertarik untuk bekerja sama atau sekadar menyapa?
+          Saya akan senang mendengar kabar dari Anda.
+        </p>
+
+        <a class="button" href="mailto:aldousss444@gmail.com">
+          Kirim email <span aria-hidden="true">↗</span>
+        </a>
       </div>
-
-      <p>
-        Tertarik untuk bekerja sama atau sekadar menyapa?
-        Saya akan senang mendengar kabar dari Anda.
-      </p>
-
-      <a class="button" href="mailto:aldousss444@gmail.com">
-        Kirim email
-      </a>
     </section>
   </main>
 
   <footer>
     <p>© <span id="year">2026</span> Vicko Arifaldo.</p>
+    <a href="#beranda">Kembali ke atas ↑</a>
   </footer>
 </body>
 </html>
