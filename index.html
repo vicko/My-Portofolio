@@ -2,21 +2,41 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portofolio pribadi Vicko Arifaldo—siswa MPLB yang tertarik pada teknologi, pemrograman, dan desain digital.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="description" content="Portofolio pribadi Vicko Arifaldo, siswa MPLB yang tertarik pada teknologi, pemrograman, dan desain digital.">
+
   <title>Vicko Arifaldo — Portofolio</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 
 <body>
   <header class="navbar">
-    <a class="logo" href="#beranda" aria-label="Kembali ke bagian beranda">Vicko<span>.</span></a>
+    <a class="logo" href="#beranda" aria-label="Kembali ke bagian beranda">
+      Vicko<span>.</span>
+    </a>
 
-    <nav aria-label="Navigasi utama">
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="navigasi-utama"
+      aria-label="Buka menu navigasi"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="navigasi-utama" class="nav-links" aria-label="Navigasi utama">
       <a href="#tentang">Tentang</a>
       <a href="#keahlian">Keahlian</a>
       <a href="#proyek">Proyek</a>
@@ -25,10 +45,11 @@
   </header>
 
   <main>
-    <section id="beranda" class="hero">
+    <section id="beranda" class="hero" aria-labelledby="judul-utama">
       <div class="hero-content">
         <p class="label">Halo, saya</p>
-        <h1>Vicko Arifaldo.</h1>
+        <h1 id="judul-utama">Vicko Arifaldo.</h1>
+
         <p class="hero-description">
           Saya membangun website dan mengubah ide menjadi pengalaman digital
           yang sederhana, menarik, dan berguna.
@@ -41,58 +62,59 @@
       </div>
     </section>
 
-    <section id="tentang" class="section">
+    <section id="tentang" class="section" aria-labelledby="judul-tentang">
       <div class="section-heading">
         <p class="section-label">Tentang Saya</p>
-        <h2>Mengenal saya lebih dekat</h2>
+        <h2 id="judul-tentang">Mengenal saya lebih dekat</h2>
       </div>
 
       <div class="about-content">
         <p>
-          Saya merupakan siswa SMK Negeri 1 Malang jurusan Manajemen
-          Perkantoran dan Layanan Bisnis (MPLB). Saat ini, saya sedang
-          mempelajari pemrograman web dan tertarik pada filsafat serta
-          teknologi.
+          Saya merupakan siswa SMK Negeri 1 Malang jurusan
+          <strong>Manajemen Perkantoran dan Layanan Bisnis (MPLB)</strong>.
+          Saat ini, saya mempelajari pemrograman web serta tertarik pada
+          filsafat dan teknologi.
         </p>
+
         <p>
           Saya percaya bahwa teknologi dapat dibuat sederhana dan mudah
-          digunakan melalui pembelajaran yang konsisten, rasa ingin tahu,
-          serta perhatian terhadap detail.
+          digunakan melalui pembelajaran konsisten, rasa ingin tahu, dan
+          perhatian terhadap detail.
         </p>
       </div>
     </section>
 
-    <section id="keahlian" class="section">
+    <section id="keahlian" class="section" aria-labelledby="judul-keahlian">
       <div class="section-heading">
         <p class="section-label">Keahlian</p>
-        <h2>Teknologi yang sedang dipelajari</h2>
+        <h2 id="judul-keahlian">Teknologi yang sedang dipelajari</h2>
       </div>
 
-      <div class="skills" aria-label="Daftar keahlian">
+      <div class="skills">
         <article class="skill-card">
-          <span class="skill-number">01</span>
+          <span class="skill-number" aria-hidden="true">01</span>
           <h3>HTML</h3>
           <p>Membangun struktur konten web yang rapi dan mudah diakses.</p>
         </article>
 
         <article class="skill-card">
-          <span class="skill-number">02</span>
+          <span class="skill-number" aria-hidden="true">02</span>
           <h3>CSS</h3>
           <p>Mendesain tampilan antarmuka yang responsif dan menarik.</p>
         </article>
 
         <article class="skill-card">
-          <span class="skill-number">03</span>
+          <span class="skill-number" aria-hidden="true">03</span>
           <h3>JavaScript</h3>
           <p>Menambahkan interaksi dan membuat halaman web lebih dinamis.</p>
         </article>
       </div>
     </section>
 
-    <section id="proyek" class="section">
+    <section id="proyek" class="section" aria-labelledby="judul-proyek">
       <div class="section-heading">
         <p class="section-label">Portofolio</p>
-        <h2>Proyek Pilihan</h2>
+        <h2 id="judul-proyek">Proyek Pilihan</h2>
       </div>
 
       <div class="projects">
@@ -101,14 +123,21 @@
             <span>Proyek 01</span>
             <span>Dalam pembelajaran</span>
           </div>
+
           <h3>Portofolio Pribadi</h3>
           <p>
-            Website portofolio yang dibangun dengan HTML, CSS, dan JavaScript
-            sebagai media untuk mempelajari pengembangan website serta
-            menampilkan perjalanan dan karya saya.
+            Website portofolio yang dibangun menggunakan HTML dan CSS sebagai
+            media untuk mempelajari pengembangan website serta menampilkan
+            perjalanan dan karya saya.
           </p>
-          <a href="#" aria-label="Lihat detail proyek Portofolio Pribadi">
-            Lihat proyek <span aria-hidden="true">→</span>
+
+          <a
+            href="https://github.com/vicko/My-Portofolio"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Buka repository Portofolio Pribadi di GitHub"
+          >
+            Lihat repository <span aria-hidden="true">→</span>
           </a>
         </article>
 
@@ -117,23 +146,29 @@
             <span>Proyek 02</span>
             <span>Rencana</span>
           </div>
+
           <h3>Proyek Berikutnya</h3>
           <p>
-            Ruang untuk menampilkan proyek yang pernah atau sedang
-            dikerjakan, lengkap dengan teknologi, tantangan, dan hasil
-            yang dicapai.
+            Ruang untuk menampilkan proyek yang pernah atau sedang dikerjakan,
+            lengkap dengan teknologi, tantangan, dan hasil yang dicapai.
           </p>
-          <a href="#" aria-label="Lihat detail proyek berikutnya">
-            Lihat proyek <span aria-hidden="true">→</span>
+
+          <a
+            href="https://github.com/vicko"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Lihat profil GitHub Vicko"
+          >
+            Lihat GitHub <span aria-hidden="true">→</span>
           </a>
         </article>
       </div>
     </section>
 
-    <section id="kontak" class="section contact">
+    <section id="kontak" class="section contact" aria-labelledby="judul-kontak">
       <div class="section-heading">
         <p class="section-label">Kontak</p>
-        <h2>Memulai percakapan</h2>
+        <h2 id="judul-kontak">Memulai percakapan</h2>
       </div>
 
       <p>
@@ -148,9 +183,7 @@
   </main>
 
   <footer>
-    <p>© <span id="year"></span> Vicko Arifaldo.</p>
+    <p>© <span id="year">2026</span> Vicko Arifaldo.</p>
   </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
