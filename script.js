@@ -1,23 +1,42 @@
 const menuToggle = document.querySelector(".menu-toggle");
 const navigation = document.querySelector(".nav-links");
+const navLinks = navigation?.querySelectorAll("a") ?? [];
+
+function setMenuOpen(isOpen) {
+  menuToggle?.setAttribute("aria-expanded", String(isOpen));
+  menuToggle?.setAttribute(
+    "aria-label",
+    isOpen ? "Tutup menu navigasi" : "Buka menu navigasi"
+  );
+  navigation?.classList.toggle("nav-open", isOpen);
+  menuToggle?.classList.toggle("is-active", isOpen);
+}
 
 menuToggle?.addEventListener("click", () => {
   const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
-
-  menuToggle.setAttribute("aria-expanded", String(!isOpen));
-  menuToggle.setAttribute(
-    "aria-label",
-    isOpen ? "Buka menu navigasi" : "Tutup menu navigasi"
-  );
-  navigation?.classList.toggle("nav-open", !isOpen);
+  setMenuOpen(!isOpen);
 });
 
-navigation?.querySelectorAll("a").forEach((link) => {
-  link.addEventListener("click", () => {
-    menuToggle?.setAttribute("aria-expanded", "false");
-    menuToggle?.setAttribute("aria-label", "Buka menu navigasi");
-    navigation.classList.remove("nav-open");
-  });
+navLinks.forEach((link) => {
+  link.addEventListener("click", () => setMenuOpen(false));
+});
+
+// Close the menu when Escape is pressed or when clicking outside it.
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    setMenuOpen(false);
+  }
+});
+
+document.addEventListener("click", (event) => {
+  if (
+    menuToggle &&
+    navigation &&
+    !menuToggle.contains(event.target) &&
+    !navigation.contains(event.target)
+  ) {
+    setMenuOpen(false);
+  }
 });
 
 const year = document.querySelector("#year");
